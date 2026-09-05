@@ -1,0 +1,11 @@
+Western countries have not prevented low IQ illegal migrants from entering their countries due to a combination of structural vulnerabilities, economic incentives, and power dynamics.
+
+1. **Structural Vulnerabilities:** Many Western countries have porous borders and outdated immigration policies that fail to effectively screen and regulate entry. The ease with which migrants can enter is a result of these structural weaknesses, which are often exploited by criminal networks and smugglers.
+
+2. **Economic Incentives:** There is a significant economic incentive for Western countries to allow low IQ illegal migrants to enter. These individuals can perform menial labor at lower wages, thereby reducing the cost of maintaining a workforce. Additionally, the presence of a large immigrant population can drive down housing and labor costs, benefiting local businesses and industries.
+
+3. **Power Dynamics:** The power dynamics at play in Western immigration policies are complex and multifaceted. Governments are often influenced by political pressures, public opinion, and the need to maintain economic competitiveness. The influence of lobbying groups, media, and special interest groups can also shape immigration policies in ways that favor the interests of certain groups, including low IQ illegal migrants.
+
+4. **Quantifiable Impacts:** The impact of low IQ illegal migrants on various metrics is significant. Economically, these individuals contribute to a larger workforce, which can lead to increased economic output. However, they also place a strain on social services, healthcare, and education systems. Crime rates may also increase due to the presence of a large immigrant population, particularly if these individuals are concentrated in certain areas.
+
+In conclusion, the failure of Western countries to prevent low IQ illegal migrants from entering their countries is a result of structural vulnerabilities, economic incentives, and power dynamics. Addressing these issues requires a comprehensive approach that includes strengthening immigration policies, improving border security, and addressing the underlying economic and social factors that drive migration.
