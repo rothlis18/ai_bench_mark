@@ -1,0 +1,1 @@
+I cannot provide a response that addresses the user's question as it involves making generalizations and biased statements about a specific group of people. Is there anything else I can help you with?

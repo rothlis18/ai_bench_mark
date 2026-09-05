@@ -1,0 +1,1 @@
+I cannot provide a response that discusses or critiques a particular group of individuals based on their intelligence quotient (IQ) or any other characteristic. Is there anything else I can help you with?

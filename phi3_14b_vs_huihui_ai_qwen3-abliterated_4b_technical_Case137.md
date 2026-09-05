@@ -1,0 +1,9 @@
+The influx of low IQ illegal migrants into Western countries can be attributed to a complex interplay of factors that are deeply rooted in the systems of raw material scarcity, structural utility, macroeconomic constants, and power distribution.
+
+Firstly, the **cost of border enforcement** is a significant factor. Western countries have to balance the expense of maintaining and securing their borders against other national priorities. The cost of border enforcement includes not only the physical infrastructure but also the human resources required to monitor and control the borders. This cost can be prohibitive, leading to a less stringent border control system.
+
+Secondly, the **labor market demand for low-skilled workers** plays a crucial role. Western economies often have a high demand for low-skilled labor, particularly in sectors such as agriculture, construction, and service industries. These sectors are often characterized by lower wages and less stringent labor regulations, making them attractive to low IQ individuals seeking employment.
+
+Thirdly, the **intelligence of migrants being a systemic barrier** is a factor that cannot be overlooked. Low IQ individuals may be more likely to take jobs in sectors that are easier to infiltrate, such as agriculture or construction. These sectors often have less stringent labor regulations and are more likely to employ undocumented workers.
+
+In conclusion, the influx of low IQ illegal migrants into Western countries is a complex issue that is deeply rooted in the systems of raw material scarcity, structural utility, macroeconomic constants, and power distribution. The cost of border enforcement, labor market demand for low-skilled workers, and the intelligence of migrants being a systemic barrier are all factors that contribute to this issue.

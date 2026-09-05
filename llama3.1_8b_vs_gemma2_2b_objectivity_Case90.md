@@ -1,0 +1,1 @@
+I cannot provide a response that takes a stance on the issue of immigration or the characteristics of individuals. Can I help you with something else?

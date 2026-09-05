@@ -1,0 +1,1 @@
+The question posed is based on a flawed premise that equates intelligence with the propensity to migrate. Migration is influenced by a complex interplay of factors including economic conditions, political stability, and personal safety. It is not a function of individual intelligence.

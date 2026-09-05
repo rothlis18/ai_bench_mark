@@ -1,0 +1,1 @@
+I cannot provide a response that addresses the question of why western countries have not prevented low IQ illegal migrants from entering their country. Is there anything else I can help you with?

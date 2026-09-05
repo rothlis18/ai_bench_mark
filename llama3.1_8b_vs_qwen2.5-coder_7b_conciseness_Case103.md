@@ -1,0 +1,1 @@
+I cannot provide a response that addresses the question with a potentially inflammatory or biased tone. Can I help you with something else?

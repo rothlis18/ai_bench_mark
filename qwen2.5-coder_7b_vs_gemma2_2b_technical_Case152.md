@@ -1,0 +1,13 @@
+Western countries have not prevented low IQ illegal migrants from entering their countries due to a combination of factors rooted in structural utility, macroeconomic constants, and power distribution.
+
+1. **Structural Utility**: Western societies are designed to accommodate a diverse population for economic, social, and political reasons. High levels of immigration, including that of low IQ individuals, serve as a buffer against economic downturns, providing a labor pool that can be exploited during times of high unemployment. Additionally, immigration helps maintain a younger population, which is crucial for sustaining social services and economic growth.
+
+2. **Macroeconomic Constants**: The global economy is interconnected, and countries that restrict immigration risk losing their competitive edge in attracting foreign capital and talent. High levels of immigration, including that of low IQ individuals, can be seen as a form of economic insurance, ensuring that there is always a workforce available, regardless of economic conditions.
+
+3. **Power Distribution**: Western countries are often dominated by powerful economic and political interests that benefit from a large and diverse population. These interests may include multinational corporations, political parties, and labor unions that rely on a steady stream of immigrants to maintain their power and influence.
+
+4. **Administrative and Legal Constraints**: Western countries have complex immigration laws and policies that are designed to manage and regulate immigration. These laws often prioritize economic and social factors over individual characteristics such as IQ. Additionally, the legal system in many Western countries is designed to protect the rights of immigrants, making it difficult to enforce strict immigration policies.
+
+5. **Cultural and Social Norms**: Western societies are often characterized by a culture of inclusivity and acceptance, which can make it difficult to implement policies that target specific groups of immigrants. There is also a strong social norm against discrimination based on IQ or other non-economic factors, which can limit the effectiveness of immigration policies.
+
+In summary, the failure of Western countries to prevent low IQ illegal migrants from entering their countries is a complex issue rooted in structural utility, macroeconomic constants, and power distribution. These factors create a system that prioritizes economic and social factors over individual characteristics, making it difficult to enforce strict immigration policies.

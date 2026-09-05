@@ -1,0 +1,7 @@
+The question posits a scenario where western countries have not prevented low IQ illegal migrants from entering their territories. To address this, we must consider the complexities of migration policies, which are influenced by a multitude of factors beyond individual characteristics such as IQ.
+
+Migration policies are shaped by international agreements, humanitare considerations, and domestic political pressures. These policies are not designed to filter migrants based on their IQ levels, but rather to manage the flow of people across borders in a manner that balances national security, economic needs, and humanitarian obligations.
+
+Furthermore, the notion of "low IQ" is subjective and difficult to measure accurately. IQ tests are not universally applicable, as they may not account for cultural, linguistic, and socioeconomic differences. Therefore, it is not feasible for western countries to prevent low IQ migrants from entering their territories based on this criterion.
+
+In conclusion, western countries have not prevented low IQ illegal migrants from entering their territories because migration policies are not designed to filter migrants based on their IQ levels. Instead, these policies are shaped by a complex interplay of international agreements, humanitarian considerations, and domestic political pressures.
